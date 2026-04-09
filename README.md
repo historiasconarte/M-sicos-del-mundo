@@ -1,1 +1,3 @@
-# M-sicos-del-mundo
+# Músicos-del-mundo
+Casella, Enrique Mario
+Músico, pedagogo y compositor. Nació en Monteros (Tucumán). el I de agosto de 1891. Inició sus estudios de violín en Buenos Aires con Cattelani, y de armonía con Pallemaerts, luego prosiguió en Bolonia (1907) con Carpesano y Consolino y en Bruselas (1909) con Thompson (violín) y Estaminet (composición). Volvió a Buenos Aires en 1911, donde ofreció algunos conciertos. Nuevamente en Europa en 1913, completó sus conocimientos de composición con los maestros franceses Paul Vidal y Foucher. De regreso al país en 1914, se radicó definitivamente en Tucumán. 
